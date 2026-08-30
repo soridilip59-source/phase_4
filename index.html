@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Content Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🤖 AI Content Generator</h1>
+
+        <p>Ask Gemini AI anything</p>
+
+
+        <!-- Feature Buttons -->
+
+        <div class="buttons">
+
+            <button class="active" onclick="selectFeature('ask')">
+                Ask Me
+            </button>
+
+            <button onclick="selectFeature('summary')">
+                Summarize
+            </button>
+
+            <button onclick="selectFeature('ideas')">
+                Ideas
+            </button>
+
+            <button onclick="selectFeature('definition')">
+                Definition
+            </button>
+
+        </div>
+
+
+        <!-- Input -->
+
+        <h2 id="title">Ask Me Anything</h2>
+
+        <textarea
+            id="input"
+            placeholder="Ask your question here..."
+        ></textarea>
+
+
+        <!-- Generate -->
+
+        <button
+            id="generate"
+            onclick="generateContent()">
+
+            Generate
+
+        </button>
+
+
+        <!-- Loading -->
+
+        <p id="loading"></p>
+
+
+        <!-- Error -->
+
+        <p id="error"></p>
+
+
+        <!-- Result -->
+
+        <div class="result">
+
+            <h3>AI Response</h3>
+
+            <div id="output">
+                Your response will appear here...
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
